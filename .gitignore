@@ -1,0 +1,17 @@
+# Java compiled files
+*.class
+out/
+bin/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Other IDE files
+.idea/
+*.iml
+
+# Temporary files
+*.log

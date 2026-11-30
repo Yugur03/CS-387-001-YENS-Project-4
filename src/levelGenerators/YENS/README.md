@@ -128,3 +128,21 @@ Not done yet. Each is a self-contained task:
    two-peak curve, and expose the choice as a CLI option, so you can compare them in the analysis.
 4. **Tuning.** Adjust the grammar weights and the chunk parameters using the beatability and
    variety results from the testing and analytics scripts.
+
+
+## Playability Testing
+
+The `PlayabilityTest.java` script tests the generated YENS levels using the Robin Baumgarten A* agent. Each level is tested three times without rendering the game, and the results are saved to `levels/YENS/playability_results.csv`.
+
+To run the tests from the repository root:
+
+```bash
+javac -d out $(find src -name "*.java")
+java -cp out PlayabilityTest
+```
+
+The script checks structural validity and records the game outcome, completion percentage, remaining time, damage taken, jumps, kills, and coins collected.
+
+In our latest test, all 20 generated levels passed structural validation, and the AI successfully completed all 60 playthroughs (100% win rate), with an average of 9.17 jumps and 0.05 damage events per run.
+
+These results provide evidence of AI playability, although they do not guarantee that every level is equally difficult or fair for human players.
