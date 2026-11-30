@@ -1,0 +1,21 @@
+file,seed,width,difficulty_scale,attempts,derivation
+lvl-1.txt,388,150,1.00,1,intro@0.00 pipes@0.22 flat@0.03 enemies@0.11 gap@0.38 reward@0.14 enemies@0.34 gap@0.52 reward@0.36 flat@0.46 enemy_wave@0.60 reward@0.45 islands@0.75 flat@0.62 reward@0.66 outro@0.00
+lvl-2.txt,389,150,1.00,1,intro@0.00 flat@0.03 pipes@0.25 reward@0.06 flat@0.19 gap@0.37 flat@0.18 reward@0.26 flat@0.38 pipes@0.52 islands@0.57 hill@0.44 enemies@0.62 gap@0.83 hill@0.55 flat@0.78 flat@0.69 outro@0.00
+lvl-3.txt,390,150,1.00,1,intro@0.00 stairs@0.15 reward@0.00 enemies@0.14 gap@0.36 flat@0.20 enemies@0.28 enemy_wave@0.54 hill@0.32 flat@0.52 gap@0.68 flat@0.52 islands@0.78 flat@0.63 flat@0.75 outro@0.00
+lvl-4.txt,391,150,1.00,1,intro@0.00 enemies@0.07 stairs@0.20 flat@0.08 gap@0.30 flat@0.14 enemies@0.25 enemy_wave@0.50 flat@0.33 enemies@0.46 islands@0.69 stairs@0.72 reward@0.58 flat@0.77 outro@0.00
+lvl-5.txt,392,150,1.00,1,intro@0.00 enemies@0.02 pipes@0.26 reward@0.05 enemy_wave@0.39 reward@0.27 pipes@0.53 flat@0.34 pipes@0.66 flat@0.51 reward@0.56 flat@0.68 enemy_wave@0.88 outro@0.00
+lvl-6.txt,393,150,1.00,1,intro@0.00 gap@0.17 hill@0.00 pipes@0.31 hill@0.16 enemies@0.31 pipes@0.49 reward@0.32 enemies@0.42 gap@0.62 hill@0.68 hill@0.51 enemies@0.67 flat@0.61 outro@0.00
+lvl-7.txt,394,150,1.00,1,intro@0.00 hill@0.03 stairs@0.24 flat@0.15 hill@0.36 reward@0.19 flat@0.42 stairs@0.58 reward@0.37 enemies@0.58 pipes@0.79 reward@0.56 hill@0.85 flat@0.82 outro@0.00
+lvl-8.txt,395,150,1.00,1,intro@0.00 enemies@0.05 gap@0.22 flat@0.04 reward@0.08 hill@0.24 gap@0.48 flat@0.29 reward@0.31 enemies@0.49 stairs@0.71 hill@0.46 flat@0.71 hill@0.88 flat@0.63 flat@0.72 outro@0.00
+lvl-9.txt,396,150,1.00,1,intro@0.00 enemies@0.06 enemy_wave@0.29 reward@0.12 enemies@0.24 stairs@0.48 flat@0.29 reward@0.28 enemies@0.45 pipes@0.68 pipes@0.78 hill@0.58 enemies@0.73 flat@0.64 outro@0.00
+lvl-10.txt,397,150,1.00,1,intro@0.00 flat@0.06 gap@0.19 flat@0.06 reward@0.09 stairs@0.36 flat@0.13 reward@0.20 hill@0.33 gap@0.61 flat@0.35 reward@0.41 pipes@0.71 flat@0.58 enemies@0.73 flat@0.64 outro@0.00
+lvl-11.txt,398,150,1.00,1,intro@0.00 hill@0.10 gap@0.29 flat@0.06 reward@0.15 enemies@0.23 pipes@0.49 flat@0.33 reward@0.39 pipes@0.70 flat@0.55 enemies@0.69 reward@0.65 flat@0.72 outro@0.00
+lvl-12.txt,399,150,1.00,1,intro@0.00 enemy_wave@0.24 flat@0.01 reward@0.08 enemies@0.23 enemy_wave@0.47 flat@0.28 reward@0.29 enemies@0.45 stairs@0.65 reward@0.53 flat@0.60 pipes@0.84 stair_gap@0.84 outro@0.00
+lvl-13.txt,400,150,1.00,1,intro@0.00 enemies@0.03 pipes@0.25 reward@0.08 hill@0.35 flat@0.17 reward@0.19 pipes@0.49 flat@0.25 reward@0.31 enemies@0.48 islands@0.70 flat@0.56 reward@0.60 reward@0.67 outro@0.00
+lvl-14.txt,401,150,1.00,1,intro@0.00 enemies@0.00 enemy_wave@0.23 hill@0.16 hill@0.27 enemy_wave@0.52 flat@0.38 reward@0.44 stair_gap@0.73 reward@0.57 enemies@0.69 flat@0.70 outro@0.00
+lvl-15.txt,402,150,1.00,1,intro@0.00 flat@0.03 enemy_wave@0.25 hill@0.12 gap@0.44 flat@0.21 reward@0.21 flat@0.39 pipes@0.57 flat@0.37 enemies@0.49 stair_gap@0.70 islands@0.75 flat@0.66 flat@0.73 outro@0.00
+lvl-16.txt,403,150,1.00,1,intro@0.00 enemy_wave@0.21 reward@0.04 enemies@0.27 gap@0.41 flat@0.24 reward@0.30 flat@0.43 stairs@0.56 reward@0.43 flat@0.62 islands@0.80 reward@0.67 outro@0.00
+lvl-17.txt,404,150,1.00,1,intro@0.00 enemy_wave@0.18 flat@0.03 pipes@0.34 hill@0.14 stairs@0.49 flat@0.36 islands@0.60 flat@0.45 reward@0.50 enemies@0.63 gap@0.87 flat@0.65 outro@0.00
+lvl-18.txt,405,150,1.00,1,intro@0.00 enemies@0.08 pipes@0.27 flat@0.00 reward@0.02 enemy_wave@0.33 reward@0.14 islands@0.51 hill@0.35 flat@0.50 hill@0.66 enemy_wave@0.79 hill@0.60 reward@0.71 outro@0.00
+lvl-19.txt,406,150,1.00,1,intro@0.00 flat@0.03 gap@0.24 flat@0.08 reward@0.05 hill@0.20 enemy_wave@0.45 flat@0.30 reward@0.27 gap@0.68 flat@0.42 reward@0.46 stair_gap@0.75 reward@0.60 flat@0.75 outro@0.00
+lvl-20.txt,407,150,1.00,1,intro@0.00 hill@0.09 stairs@0.30 reward@0.08 enemy_wave@0.43 flat@0.25 enemy_wave@0.55 reward@0.40 gap@0.71 flat@0.48 reward@0.47 enemies@0.65 enemy_wave@0.90 outro@0.00
