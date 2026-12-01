@@ -193,4 +193,9 @@ final class LevelBuilder {
         enemyRequests.clear();
         return placed;
     }
+
+    void cannon(int height) {
+        int safeHeight = Math.max(1, Math.min(MAX_STEP_UP, height));
+        stack(MarioLevelModel.BULLET_BILL, safeHeight);
+    }
 }

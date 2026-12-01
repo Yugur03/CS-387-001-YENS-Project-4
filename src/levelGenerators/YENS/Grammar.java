@@ -119,6 +119,7 @@ final class Grammar {
                 .add("RELEASE", 3, "reward")
                 .add("RELEASE", 2, "flat", "reward")
                 .add("RELEASE", 1, "hill")
-                .add("RELEASE", 1, "flat");
+                .add("RELEASE", 1, "flat")
+                .add("CHALLENGE", 2, 0.25, "cannons");
     }
 }

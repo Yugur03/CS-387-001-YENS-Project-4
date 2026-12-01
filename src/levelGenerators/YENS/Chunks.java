@@ -32,6 +32,7 @@ final class Chunks {
         register(m, "hill", 14, Chunks::hill);
         register(m, "islands", 26, Chunks::islands);
         register(m, "reward", 10, Chunks::reward);
+        register(m, "cannons", 20, Chunks::cannons);
         return m;
     }
 
@@ -203,6 +204,30 @@ final class Chunks {
         }
         if (b.chance(0.5)) b.setGroundTop(old);          // otherwise it is a permanent terrace
         b.ground(2);
+    }
+
+    static void cannons(LevelBuilder builder, double difficulty) {
+        int cannonCount = 1;
+        if (difficulty > 0.35) cannonCount++;
+        if (difficulty > 0.75 && builder.chance(0.5)) cannonCount++;
+        int maxHeight = (difficulty < 0.35) ? 2 : Math.min(LevelBuilder.MAX_STEP_UP, 3);
+        builder.ground(builder.between(2, 3));
+        for (int i = 0; i < cannonCount; i++) {
+            int cannonHeight = builder.between(1, maxHeight);
+            builder.cannon(cannonHeight);
+            boolean hasNextCannon = i < cannonCount - 1;
+            if (hasNextCannon) {
+                int gapStart = builder.x;
+                int gapWidth = builder.between(3, 5);
+                builder.ground(gapWidth);
+                boolean addEnemy = difficulty > 0.45 && gapWidth >= 4 && builder.chance(difficulty * 0.6);
+                if (addEnemy) {
+                    int enemyX = gapStart + gapWidth / 2;
+                    builder.requestEnemy(enemyX, builder.pickEnemy(difficulty));
+                }
+            }
+        }
+        builder.ground(builder.between(2, 3));
     }
 
     // ------------------------------------------------------------------ rewards
