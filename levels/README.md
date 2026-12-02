@@ -18,7 +18,7 @@ Symbol Reference:
 - 'K': Winged Green Koopa
 - 'r': Red Koopa
 - 'X': Ground Block
-- '#': Pyramind Block
+- '#': Pyramid Block
 - '%': Jump through platform
 - '|': Background for the jump through platform
 - '\*': Bullet bill where the top '\*' will be the bullet bill head
@@ -31,11 +31,11 @@ Symbol Reference:
 - 'D': Used block
 - 'S': Normal Brick Block
 - 'C': Coing Brick Block
-- 'U': Musrhoom Brick Block
+- 'U': Mushroom Brick Block
 - 'L': 1 up Block
 - 'o': Coin
 - 't': Empty Pipe
-- 'T': Pipe with Piranaha Plant in it
+- 'T': Pipe with Piranha Plant in it
 - '<': Top left of empty pipe
 - '>': Top right of empty pipe
 - '[': Left of empty pipe
