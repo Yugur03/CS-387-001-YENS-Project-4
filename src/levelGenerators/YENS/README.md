@@ -68,7 +68,7 @@ Productions carry weights and minimum progress gates (0 to 1), so harder element
 | CHALLENGE | `cannons` | >= 0.25 |
 | CHALLENGE | `islands` | >= 0.30 |
 | CHALLENGE | `stair_gap` | >= 0.45 |
-| RELEASE | `reward`, `flat reward`, `hill`, `flat2` | None |
+| RELEASE | `reward`, `flat reward`, `hill`, | None |
 
 ### 2. Build: Parameterized Chunks and Difficulty Curve (`Chunks.java`, `LevelBuilder.java`)
 
@@ -101,7 +101,7 @@ Higher values of `d` scale features such as gap width, pipe height, piranha plan
 | `stair_gap` | Stairs–pit–stairs sequence |
 | `hill` | Raised plateau/valley or permanent ground height change |
 | `reward` | Coin rows, block rows, or spaced ? blocks |
-| `cannons` | 1–3 Bullet Bill cannons (`*`) of height 1–3, optionally with an enemy between them |
+| `cannons` | 1–3 Bullet Bill cannons (`*`), optionally with an enemy between them |
 | `outro` | Final staircase and goal flag (`F`) |
 
 `LevelBuilder` enforces playability and fairness constraints while building, including:
